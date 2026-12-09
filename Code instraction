@@ -1,0 +1,38 @@
+gmail set codes:
+git config --global user.name "Your Name"
+git config --global user.email "your@gmail.com"
+
+github connect :
+git clone https://github______
+
+edit files:
+cd "foldername"
+git add filename
+     (or)
+git add .
+(files are update)
+
+git commit -m "enter comment"
+git push origin main
+
+new folder connect to github:
+create new folder insaid th3 acode app
+cd "foldername"
+git init
+git add filemane
+git commit -m "enter your comments"
+
+*create new reposotive insaid the hithub
+copy the reposotive code*
+
+git remote add origin https:________ 
+git branch *(optinal)
+git branch -M main
+git branch *(optinal)
+git push origin main
+
+github edite(like create file,delete file):
+cd "foldername"
+git pull
+
+
