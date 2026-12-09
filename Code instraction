@@ -39,41 +39,22 @@ git pull
 GIT BRANCH COMMANDS:
 
 check branch:
-
-git branch
-
+     git branch
 pull changes:
-
-git pull
-
+    git pull
 switch branch:
-
-git checkout branchname
-
+    git checkout branchname
 check all branches:
-
-git branch -a
-
+    git branch -a
 add files:
-
-git add .
-
+     git add .
 commit changes:
-
-git commit -m "enter comment"
-
+      git commit -m "enter comment"
 push changes:
-
-git push origin branchname
-
+     git push origin branchname
 compare branches:
-
-git diff main 
-
+     git diff main 
 merge branch:
-
-git merge branchname
-
+    git merge branchname
 push main branch:
-
-git push origin main
+    git push origin main
