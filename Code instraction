@@ -7,7 +7,7 @@ git clone https://github______
 
 edit files:
 cd "foldername"
-git add filename
+git add "filename"
      (or)
 git add .
 (files are update)
