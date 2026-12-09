@@ -36,3 +36,44 @@ cd "foldername"
 git pull
 
 
+GIT BRANCH COMMANDS:
+
+check branch:
+
+git branch
+
+pull changes:
+
+git pull
+
+switch branch:
+
+git checkout branchname
+
+check all branches:
+
+git branch -a
+
+add files:
+
+git add .
+
+commit changes:
+
+git commit -m "enter comment"
+
+push changes:
+
+git push origin branchname
+
+compare branches:
+
+git diff main 
+
+merge branch:
+
+git merge branchname
+
+push main branch:
+
+git push origin main
