@@ -58,3 +58,9 @@ merge branch:
     git merge branchname
 push main branch:
     git push origin main
+pull options:
+  git pull 
+  * only includes current branch
+  git pull origin branchname
+  * ithu specifice ha thevapadurathu include pannum
+  
