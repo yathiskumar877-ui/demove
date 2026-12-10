@@ -63,4 +63,8 @@ pull options:
   * only includes current branch
   git pull origin branchname
   * ithu specifice ha thevapadurathu include pannum
-  
+  Rebase:
+Rearranges commits in a straight line.
+
+Command:
+"git pull origin main --rebase"
