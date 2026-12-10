@@ -16,7 +16,7 @@ git commit -m "enter comment"
 git push origin main
 
 new folder connect to github:
-create new folder insaid th3 acode app
+create new folder insaid the acode app
 cd "foldername"
 git init
 git add filemane
