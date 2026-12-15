@@ -68,3 +68,11 @@ Rearranges commits in a straight line.
 
 Command:
 "git pull origin main --rebase"
+
+Basic Command:
+pwd          # Current location
+ls           # Files and folders பார்க்க
+cd folder    # Folder-க்குள் செல்ல
+cd ..        # Previous folder-க்கு செல்ல
+cd ~         # Home directory-க்கு செல்ல
+cd /         # Root directory-க்கு செல்ல
